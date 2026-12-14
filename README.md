@@ -4,9 +4,9 @@ Program Studi Teknik Informatika, Fakultas Sains dan Teknologi
 Universitas Muhammadiyah Sukabumi (UMMI)
 
 Identitas Mahasiswa
-Nama: Indra
-NIM: 2330511069
-SEED: 1069 (4 digit terakhir NIM)
+Nama: Mochamad Rizki Ramdani
+NIM: 2330511070
+SEED: 1070 (4 digit terakhir NIM)
 Tag Rilis:
 v0.1-praproses (Pertemuan 1–4)
 v0.2-tepi (Pertemuan 5: Deteksi Tepi)
@@ -20,7 +20,7 @@ Deskripsi Singkat Kasus
 SIMUTEH dirancang untuk membantu kelompok tani teh rakyat di Kabupaten Sukabumi dalam menyortir mutu daun teh berdasarkan tingkat keparahan penyakit cacar daun (blister blight yang disebabkan jamur Exobasidium vexans). Sistem memproses foto daun di atas nampan sortir dari kamera telepon genggam untuk menghasilkan rekomendasi kelas mutu (Sehat, Bercak Ringan, atau Bercak Berat) secara objektif di bawah variasi pencahayaan lapangan (normal, gelap, terang, kontras rendah, bayangan).
 
 Struktur Repositori
-simuteh-2330511069/
+simuteh-2330511070/
 ├── data/
 │   └── sintetis/              # Dataset citra sintetis (60 citra x 4 varian + label.csv)
 │       ├── citra/             # Citra masukan lapangan (gangguan cahaya + derau)
